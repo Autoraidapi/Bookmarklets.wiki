@@ -1,4 +1,3 @@
-
 JavaScript REPL
 
 Begins a loop and evaluates any javascript.
@@ -121,4 +120,17 @@ javascript:(function(cache) { var check = confirm('Enter Synchronous Interface?'
     }
 }
 )([]);
+```
+
+Linkify Window
+
+```javascript
+(function(locd){
+
+  with(window.open()){
+    document.write('<script><\/script>');
+    document.close();
+  }
+
+})(window.location)
 ```
