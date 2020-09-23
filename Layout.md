@@ -45,3 +45,18 @@ javascript:(function(meta){   if(document.getElementById('metaview')){  document
   
 })(document.createElement('meta'));
 ```
+
+### Fullscreen Hack
+
+I haven't got this down to 1 step yet.
+Dynamically injected from CDN, the developer section has a script pointed at the CDN. The script to load is screen.js. 
+The library is BigScreen. 
+Define Object properties of the parameter passed in the function.
+Attach webkitfullscreen events to the document
+Background color should be set or the screen will be mostly black. 
+
+```
+
+```
+
+
