@@ -14,14 +14,21 @@ javascript:(function(meta){   if(document.getElementById('metaview')){  document
 */
 (function(meta){ 
 	
-  function isNumber(obj) { return !!(obj === 0 || (obj && obj.toExponential && obj.toFixed)); }
+  function isNumber(obj) { 
+    return !!(obj === 0 || (obj && obj.toExponential && obj.toFixed)); 
+  }
 	
   if(document.getElementById('metaview')){ 
     document.head.removeChild(document.getElementById('metaview')); 
   }
 	
-  var io = parseInt(prompt('Viewport Scale Between 0 and 1'));
-  if(!isNumber(io)){ alert('Requires a number'); return false; }
+  // var io = parseInt(prompt('Viewport Scale Between 0 and 1'));
+  var io = prompt('Viewport Scale Between 0 and 1');
+
+  if(!isNumber(io)){ 
+    alert('Requires a number'); 
+    return false; 
+  }
 	
   meta.id = 'metaview'; 
   meta.name = 'viewport'; 
