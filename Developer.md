@@ -1,4 +1,22 @@
 
+JavaScript REPL
+
+Begins a loop and evaluates any javascript.
+
+```
+javascript:(function(){ var input = prompt('exit to quit\n>'); while(input !== 'exit'){ alert(eval(input)); console.log(eval(input)); input = prompt('exit to quit\n>'); } })()
+```
+
+```javascript
+(function(){ 
+  var io = prompt('exit to quit\n>'); 
+  while(io !== 'exit'){ 
+    alert(eval(input)); 
+    io = prompt('exit to quit\n>'); 
+  } 
+})()
+```
+
 Todo Functions
 
 Begins a loop with dialog functions, exit will end.
