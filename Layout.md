@@ -18,8 +18,3 @@ Attach webkitfullscreen events to the document
 
 Background color should be set or the screen will be mostly black. 
 
-```
-https://assets.codepen.io/1674766/screen.js
-```
-
-
