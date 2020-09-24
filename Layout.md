@@ -4,7 +4,7 @@ Welcome to the bookmarklets wiki!
  
 Opens a prompt dialog box and expects a number. You could go higher than 1, but 0-1 should be suitable for most cases.
 
-### Fullscreen Hack
+### [Fullscreen Hack](https://assets.codepen.io/1674766/screen.js)
 
 I haven't got this down to 1 step yet.
 
