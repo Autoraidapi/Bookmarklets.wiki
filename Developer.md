@@ -1,11 +1,4 @@
-### JavaScript REPL
+### [View Variables](https://github.com/Autoraidapi/bookmarklets/blob/93b1475693ddd6410345e9ae2915b1cdd8ff3228/assets/js/lib/developer/view-variables.js#L5)
 
-Begins a loop and evaluates any javascript.
+Lookup all global variables not native to the window and writes them to a table in a new window.
 
----
-
-### Todo Functions
-
-Begins a loop with dialog functions, exit will end.
-
----
