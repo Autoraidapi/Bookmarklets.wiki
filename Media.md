@@ -1,8 +1,3 @@
+### [Open Media](https://github.com/Autoraidapi/bookmarklets/blob/93b1475693ddd6410345e9ae2915b1cdd8ff3228/assets/js/lib/media/open-media.js#L4)
 
-### [Open Media Source](https://github.com/Autoraidapi/bookmarklets/blob/489a9da0b71fb93663402b4dd50258f4d7b5f610/assets/js/script.js#L147)
-
-Lookup for embedded DOM nodes and open them as a popup. 
-Will require permission to be set. 
-Can allow for background play and downloading of the source.
-
----
+Open video in a new window so it can play minimized.
