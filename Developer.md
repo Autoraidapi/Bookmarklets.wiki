@@ -2,3 +2,6 @@
 
 Lookup all global variables not native to the window and writes them to a table in a new window.
 
+### [View JavaScript]()
+
+Opens a window with all scripts connected to that page embbed into readable frames.
