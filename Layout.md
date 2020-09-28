@@ -2,3 +2,10 @@
 
 Prompts you for a number and appends the meta tag to the document head with the set number.
 
+### [Zoom In](https://github.com/Autoraidapi/bookmarklets/blob/0b6af8ab8b057e14f457c4a72ef355960c6d8933/assets/js/lib/layout/zoom-in.js#L1)
+
+Continuous Zoom In
+
+### [Zoom Out](https://github.com/Autoraidapi/bookmarklets/blob/0b6af8ab8b057e14f457c4a72ef355960c6d8933/assets/js/lib/layout/zoom-out.js#L1)
+
+Continuous Zoom Out
