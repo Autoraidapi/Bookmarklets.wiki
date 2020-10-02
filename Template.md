@@ -1,3 +1,11 @@
+Encode URI from navigation into window.location.search;
+
+```
+javascript:(function(){var a=window,b=document,c=encodeURIComponent,d=a.open("https://autoraidapi.github.io/bookmarklets/assets/html/idb.html?title=edit&uri="+c(b.location)+"&title="+c(b.title),"bkmk_popup","left="+((a.screenX||a.screenLeft)+10)+",top="+((a.screenY||a.screenTop)+10)+",height=510px,width=550px,resizable=1,alwaysRaised=1");a.setTimeout(function(){d.focus()},300)})();
+```
+
+
+
 A Template for adding various bookmarklet links to improve users browsing experience.
 
 ```javascript
