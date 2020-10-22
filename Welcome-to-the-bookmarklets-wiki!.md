@@ -1,4 +1,3 @@
-Welcome to the bookmarklets wiki!
 
 ### [Developer](https://github.com/Autoraidapi/bookmarklets/wiki/Developer)
 
