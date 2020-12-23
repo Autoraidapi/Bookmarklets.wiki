@@ -1,24 +1,17 @@
-Encode URI from navigation into window.location.search;
-
-```
-javascript:(function(){var a=window,b=document,c=encodeURIComponent,d=a.open("https://autoraidapi.github.io/bookmarklets/assets/html/idb.html?title=edit&uri="+c(b.location)+"&title="+c(b.title),"bkmk_popup","left="+((a.screenX||a.screenLeft)+10)+",top="+((a.screenY||a.screenTop)+10)+",height=510px,width=550px,resizable=1,alwaysRaised=1");a.setTimeout(function(){d.focus()},300)})();
-```
-
-
-
-A Template for adding various bookmarklet links to improve users browsing experience.
+A Template for adding various bookmarklets.
 
 ```javascript
 
+// shadow added to DOM last
+
 (function(fragment){
 
-	// all styles could be embedded here
-	const link = document.createElement('link');
+	var link = document.createElement('link');
 	link.id='mobile-bookmark';
 	link.href = 'data:text/css, .mobile-bar { height : 1px; box-sizing : border-box; }';
 	document.head.appendChild(link);
 	
-	const section = document.createElement('section');
+	var section = document.createElement('section');
 	section.style.cssText = '\
 		display:none;\
 		position:fixed;\
@@ -31,7 +24,7 @@ A Template for adding various bookmarklet links to improve users browsing experi
 		border-bottom:1px solid #DDD;\
 	';
 
-	const button = document.createElement('button');
+	var button = document.createElement('button');
 	
 	button.innerHTML = '<img height="32" widht="32" src="https://assets.codepen.io/1674766/ic_view_list.png">';
 	
@@ -49,8 +42,10 @@ A Template for adding various bookmarklet links to improve users browsing experi
 		position:fixed;top:1px;right:1px;\
 	';
 	
-  	const bookmarklets = [
-		{ title : "", content : "", uri : 'javascript:(function(){var a=window,b=document,c=encodeURIComponent,d=a.open("https://autoraidapi.github.io/bookmarklets/assets/html/idb.html?title=edit&uri="+c(b.location)+"&title="+c(b.title),"bkmk_popup","left="+((a.screenX||a.screenLeft)+10)+",top="+((a.screenY||a.screenTop)+10)+",height=510px,width=550px,resizable=1,alwaysRaised=1");a.setTimeout(function(){d.focus()},300)})();'}
+  	var bookmarklets = [
+		{ title : "demo1", content : "", uri : 'javascript:'},
+		{ title : "demo2", content : "", uri : 'javascript:'},
+		{ title : "demo3", content : "", uri : 'javascript:'}
 	];
 	
 	var i, len = bookmarklets.length;
@@ -70,4 +65,5 @@ A Template for adding various bookmarklet links to improve users browsing experi
 	document.body.appendChild(fragment);
 	
 })(new DocumentFragment());
+
 ```
