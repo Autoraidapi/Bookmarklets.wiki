@@ -1,0 +1,1 @@
+[Bookmarklets](https://autoraidapi.github.io/bookmarklets/)
