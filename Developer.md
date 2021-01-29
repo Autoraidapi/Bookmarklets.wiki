@@ -1,5 +1,8 @@
-* [DOM Browser](https://github.com/Autoraidapi/bookmarklets/blob/master/scripts/dev/dom-browser.js)
+* [Design Mode](https://github.com/Autoraidapi/bookmarklets/blob/master/scripts/dev/document-editmode.js)
 
+Toggles documents design mode on and off.
+
+* [DOM Browser](https://github.com/Autoraidapi/bookmarklets/blob/master/scripts/dev/dom-browser.js)
 
 
 * [JavaScript Environment](https://github.com/Autoraidapi/bookmarklets/blob/master/scripts/dev/js-env.js)
